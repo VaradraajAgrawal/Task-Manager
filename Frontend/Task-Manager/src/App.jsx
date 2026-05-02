@@ -5,6 +5,7 @@ import Tasks from "./Pages/Tasks"; // The new My Tasks page
 import AddTaskModal from "./components/AddTask";
 import "./App.css";
 import { useState, useEffect } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 function App() {
   const [tasks, setTasks] = useState([]); // Shared Data
   const [editingTask, setEditingTask] = useState(null);
@@ -84,6 +85,7 @@ function App() {
           </Routes>
         </main>
       </div>
+      <SpeedInsights />
     </Router>
   );
 }
